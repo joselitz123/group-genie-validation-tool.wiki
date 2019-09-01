@@ -1,5 +1,5 @@
 # Home
-Hi!, thanks for taking your on for viewing this documentation. In this wiki will be provided the details on how to use the Group Genie Validation Tool which is more tailored for Data Hub access validation.
+Hi!, thanks for taking the time on viewing this documentation. In this wiki will be provided the details on how to use the Group Genie Validation Tool which is more tailored for Data Hub access validation.
 
 
 Installer Package(v1.1.0): [Installer(x64)](https://drive.google.com/open?id=1Rv1HxtMRiRWndor03oR6G9H8wgqI2tYt)
