@@ -1,11 +1,11 @@
 # Basic Usage
-**Note**: Kindly zoom(ctrl + scroll) to view properly the images below.
+**Note**: Kindly zoom(ctrl + scroll) to view properly the demo images below.
 ## Below are the steps for the basic usage of the tool
 1. Make sure that you're connected to the P&G network before using the app.
 2. Launch the application.
 3. Start using/validating access.
     1. Enter the list of users to validate.
-    2. Select Data Hub region.
+    2. Select the Data Hub region.
     3. Select specific access type/ data type.
     4. Click "Validate".
 
