@@ -4,4 +4,4 @@ A tool to help easier validate the access of the P&G users that is tailored for 
 1. Make sure that you're connected to the P&G network before using the app.
 2. Launch the application.
 3. Start using/validating access.
-![](https://github.com/joselitz123/group-genie-validation-tool/blob/master/resources/GGVT.gif)
+**![](https://github.com/joselitz123/group-genie-validation-tool/blob/master/resources/GGVT.gif)**
