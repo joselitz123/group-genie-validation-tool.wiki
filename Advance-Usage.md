@@ -1,5 +1,5 @@
 # Advance Usage
-**Note**: Kindly zoom(ctrl + scroll) to view properly the images below.
+**Note**: Kindly zoom(ctrl + scroll) to view properly the demo images below.
 
 ***
 
