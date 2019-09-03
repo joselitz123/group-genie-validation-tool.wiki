@@ -4,7 +4,7 @@
 1. Make sure that you're connected to the P&G network before using the app.
 2. Launch the application.
 3. Start using/validating access.
-    1. Enter the list of users to validate.
+    1. Enter the t-number or userid of the list of users to validate.
     2. Select the Data Hub region.
     3. Select specific access type/ data type.
     4. Click "Validate".
